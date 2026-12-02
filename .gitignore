@@ -11,3 +11,13 @@ worker_logs*.txt
 !.env.vps.example
 service-account.json
 secrets/*.json
+
+# Local diagnostics and generated inventories
+*.log
+*_logs*.txt
+all_docs_*.txt
+full_inventory.txt
+inventory.txt
+ip.txt
+workspaces.json
+docs_*.json
